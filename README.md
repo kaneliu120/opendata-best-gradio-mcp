@@ -30,20 +30,30 @@ real estate, travel, local businesses, B2B suppliers), read its input schema, an
 | `run_extraction` | Your key | Collect rows from one endpoint, billed per delivered row |
 | `get_job_results` | Your key | Read more rows of a running or finished job |
 
+## Run it
+
+```bash
+pip install -r requirements.txt
+python app.py            # UI at http://127.0.0.1:7860, MCP at /gradio_api/mcp/
+OPENDATA_LIVE=1 pytest   # unit tests plus a live keyless catalog check
+```
+
+It also runs unchanged as a Hugging Face Gradio Space (the YAML header above is the Space config).
+
 ## Connect an MCP client
 
 ```json
 {
   "mcpServers": {
     "opendata-best": {
-      "url": "https://kane120-opendata-best-mcp.hf.space/gradio_api/mcp/",
+      "url": "http://127.0.0.1:7860/gradio_api/mcp/",
       "headers": { "x-opendata-api-key": "odk_your_key" }
     }
   }
 }
 ```
 
-Leave out `headers` to use only the free catalog tools. Create a key at [ai.opendata.best](https://ai.opendata.best).
+Replace the URL with your host's address when you deploy it. Leave out `headers` to use only the free catalog tools. Create a key at [ai.opendata.best](https://ai.opendata.best).
 The Space forwards your key to `https://ai.opendata.best/mcp` for that request only and never stores it.
 
 For the shortest path, connect your client straight to `https://ai.opendata.best/mcp` (OAuth 2.1 or API key);
