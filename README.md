@@ -53,7 +53,7 @@ It also runs unchanged as a Hugging Face Gradio Space (the YAML header above is 
 }
 ```
 
-Replace the URL with your host's address when you deploy it. Leave out `headers` to use only the free catalog tools. Create a key at [ai.opendata.best](https://ai.opendata.best).
+Replace the URL with your host's address when you deploy it. Leave out `headers` to use only the free catalog tools. Create a key on the [OpenData Best API keys page](https://shop.opendata.best/pages/account/ai).
 The Space forwards your key to `https://ai.opendata.best/mcp` for that request only and never stores it.
 
 For the shortest path, connect your client straight to `https://ai.opendata.best/mcp` (OAuth 2.1 or API key);

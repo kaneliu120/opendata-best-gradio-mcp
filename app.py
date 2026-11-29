@@ -16,7 +16,7 @@ from opendata_client import OpenDataClient, OpenDataError, parse_arguments
 
 MAX_ROWS = 100
 CATALOG_COLUMNS = ["site", "title", "category", "endpoints", "unitPriceUsd", "maxRows", "shortDescription"]
-SIGNUP_URL = "https://ai.opendata.best"
+SIGNUP_URL = "https://shop.opendata.best/pages/account/ai"
 
 
 def _error(exc: Exception) -> dict[str, Any]:
@@ -188,7 +188,7 @@ rows as structured JSON. This Space is also an **MCP server**: add it to Claude 
 VS Code or any MCP client from the "Use via API or MCP" link at the bottom of the page.
 
 * **No key needed** for `search_sources` and `describe_source`.
-* **Your own key** for `run_extraction` and `get_job_results`: create one at [ai.opendata.best](https://ai.opendata.best),
+* **Your own key** for `run_extraction` and `get_job_results`: create one on the [API keys page](https://shop.opendata.best/pages/account/ai),
   then send it as the `x-opendata-api-key` header. Rows are billed per delivered row to your account; the Space never stores keys.
 * Prefer a direct connection? Use the native endpoint `https://ai.opendata.best/mcp` (OAuth or API key).
 """
