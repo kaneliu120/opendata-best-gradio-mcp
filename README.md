@@ -18,7 +18,7 @@ tags:
 
 # OpenData Shop MCP Server
 
-Structured Public Web Data API as an MCP server. Find a source among 100+ public websites (e-commerce, jobs,
+Structured Public Web Data API as an MCP server. Find a source among 180+ public websites (e-commerce, jobs,
 real estate, travel, local businesses, B2B suppliers), read its input schema, and collect rows as JSON.
 
 ## Tools
