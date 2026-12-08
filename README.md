@@ -76,4 +76,4 @@ Duplicate this Space as private and add an `OPENDATA_API_KEY` secret to use your
 Keep such a copy private, since anyone who can reach it spends from that key.
 
 Free CSV samples: [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples)
-· Guides and integrations: [opendata-best-docs](https://kaneliu120.github.io/opendata-best-docs/)
+· Guides and integrations: [shop.opendata.best/docs](https://shop.opendata.best/docs)
