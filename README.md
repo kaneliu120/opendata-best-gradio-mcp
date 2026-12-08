@@ -1,5 +1,5 @@
 ---
-title: OpenData Best MCP
+title: OpenData Shop MCP
 emoji: 🗂️
 colorFrom: indigo
 colorTo: green
@@ -16,7 +16,7 @@ tags:
   - datasets
 ---
 
-# OpenData Best MCP Server
+# OpenData Shop MCP Server
 
 Structured Public Web Data API as an MCP server. Find a source among 100+ public websites (e-commerce, jobs,
 real estate, travel, local businesses, B2B suppliers), read its input schema, and collect rows as JSON.
@@ -53,7 +53,7 @@ It also runs unchanged as a Hugging Face Gradio Space (the YAML header above is 
 }
 ```
 
-Replace the URL with your host's address when you deploy it. Leave out `headers` to use only the free catalog tools. Create a key on the [OpenData Best API keys page](https://shop.opendata.best/pages/account/ai).
+Replace the URL with your host's address when you deploy it. Leave out `headers` to use only the free catalog tools. Create a key on the [OpenData Shop API keys page](https://shop.opendata.best/pages/account/ai).
 The Space forwards your key to `https://ai.opendata.best/mcp` for that request only and never stores it.
 
 For the shortest path, connect your client straight to `https://ai.opendata.best/mcp` (OAuth 2.1 or API key);
